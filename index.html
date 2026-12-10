@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Write professional client proposals and quotes locally. Manual CRUD plus AI drafting with your own key. CSV/JSON export and stats. No servers, no accounts, no telemetry." />
-  <title>PropKit — AI proposal &amp; quote generator</title>
+  <title>PropKit — AI proposal & quote generator</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-192.svg" />
   <link rel="apple-touch-icon" href="icons/icon-192.svg" />
@@ -18,7 +18,7 @@
       <img src="icons/icon-44.svg" alt="" width="28" height="28" />
       <div>
         <h1>PropKit</h1>
-        <p class="tagline">AI proposal &amp; quote generator</p>
+        <p class="tagline">AI proposal & quote generator</p>
       </div>
     </div>
     <nav id="nav"></nav>
@@ -27,7 +27,7 @@
   <main id="module-mount"></main>
 
   <footer>
-    <p class="muted">PropKit — AI proposal &amp; quote generator. All data stays on your device.</p>
+    <p class="muted">PropKit — AI proposal & quote generator. All data stays on your device.</p>
   </footer>
 
   <script>window.PRODUCT_CONFIG = {"name":"PropKit","modules":["db","stats","csv-export","gemini-extract","settings","limit","proposals"],"primaryTab":"proposals","modulesCfg":{"db":{"name":"propkit","version":1,"stores":[{"name":"proposals","keyPath":"id","autoIncrement":true,"indexes":[{"name":"date","keyPath":"date"},{"name":"status","keyPath":"status"}]}]},"stats":{"source":"proposals","metrics":[{"key":"count","label":"Proposals","op":"count"},{"key":"total","label":"Total value","op":"sum","field":"amount"}],"table":{"title":"By status","columns":["Status","Count","Total"],"rows":"cat","groupBy":"status","sumField":"amount"}},"csv-export":{"columns":["title","client","amount","status","createdAt","body"],"source":"proposals","fileName":"proposals.csv","jsonFileName":"proposals.json"},"settings":{"storageKey":"propkit_ai_key","providers":[{"id":"gemini","label":"Gemini","supported":true},{"id":"openai","label":"OpenAI","supported":false},{"id":"anthropic","label":"Anthropic","supported":false}]},"limit":{"prefix":"propkit_ai_","max":20}},"ai":{"prompt":"You are a freelance proposal writer. Given a short project description, write a professional proposal. Respond with JSON only: {\"title\": string, \"client\": string|null, \"amount\": number|null, \"body\": string, \"highlights\": [string]}. Use null when a field is unknown. Do not invent values. JSON only.","required":["title","body"],"mock":{"title":"Website Redesign Proposal","client":"Acme Corp","amount":1200,"body":"We propose a full website redesign for Acme Corp.\n\n- Discovery and UX audit\n- Responsive rebuild (6 pages)\n- CMS setup and launch support","highlights":["UX audit","Responsive rebuild","Launch support"]}},"about":{"name":"PropKit","body":"<p>PropKit is a local proposal and quote generator. Write client proposals, draft with AI (your own key), review stats, and export CSV/JSON. No servers, no accounts, no telemetry — all data stays on your device.</p><h3>AI</h3><p>AI drafting uses a bring-your-own-key model: requests go directly from your browser to Gemini. We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan allows up to 10 manual proposals and 20 AI generations per month (soft limit). Pro removes the limits.</p>"},"vendorFsrs":false};</script>
