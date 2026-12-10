@@ -26,7 +26,7 @@ export function makeProposals(config, ctx) {
 
   function statusLabel(s) { s = s || 'draft'; return s.charAt(0).toUpperCase() + s.slice(1); }
   function money(v) { return '$' + (Number(v) || 0).toFixed(2); }
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
   function nowIso() { return new Date().toISOString(); }
 
   async function list() {
