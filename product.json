@@ -1,0 +1,52 @@
+{
+  "name": "PropKit",
+  "shortName": "PropKit",
+  "tagline": "AI proposal & quote generator",
+  "description": "Write professional client proposals and quotes locally. Manual CRUD plus AI drafting with your own key. CSV/JSON export and stats. No servers, no accounts, no telemetry.",
+  "theme": "#4f46e5",
+  "category": "Productivity",
+  "price": "24",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Manual proposals (up to 10/month) + AI generation (up to 20/month)", "aiLimit": "up to 20 AI generations per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$24 once" },
+  "features": [
+    "Proposal CRUD: title, client, amount, status, scope",
+    "AI drafting with your own Gemini key — review before saving",
+    "Stats: totals and by-status breakdown",
+    "CSV / JSON export in clean columns",
+    "IndexedDB local storage — zero upload",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Export", "value": "CSV + JSON in clean columns" },
+    { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "PropKit vs subscription proposal tools",
+    "headers": ["PropKit", "Subscription tools"],
+    "rows": [
+      ["$24 once", "$20-60/mo"],
+      ["100% local", "Cloud + account required"],
+      ["AI with your own key", "AI bundled in subscription"]
+    ]
+  },
+  "faq": [
+    { "q": "Where is my data stored?", "a": "On your device in IndexedDB. Nothing is uploaded." },
+    { "q": "Does it use AI?", "a": "Yes — AI drafting with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "Is there a free version?", "a": "Yes — manual proposals (up to 10/month) and AI generation (up to 20/month) are free. Pro removes the limits." },
+    { "q": "What does Pro cost?", "a": "$24 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + local-first privacy + BYOK AI drafting.",
+  "keywords": ["proposal", "quote", "freelance", "local", "offline", "privacy", "ai proposal", "client proposal"],
+  "jsonldType": "SoftwareApplication",
+  "social": "PropKit: write client proposals locally with AI drafting, $24 once, zero upload.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "GigPipeline — Freelance Client CRM (Notion template)", "desc": "Client-management template for the same freelancer audience.", "url": "" }
+  ]
+}
